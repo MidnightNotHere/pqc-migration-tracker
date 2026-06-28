@@ -1,0 +1,11 @@
+agency,sector,inventory_complete,migration_plan_published,pqc_pilot_started,fips203_adoption_target,status,last_updated,source
+Department of Defense,Defense,Yes,Yes,Yes,2027,In Progress,2025-01-15,OMB M-23-02 FY2024 agency report
+Department of Homeland Security,Homeland Security,Yes,Yes,No,2030,Planning,2024-11-01,OMB M-23-02 FY2024 agency report
+National Institute of Standards and Technology,Standards,Yes,Yes,Yes,2025,In Progress,2025-02-01,NIST CSRC PQC project status page
+Department of Energy,Energy,Yes,No,No,2030,Planning,2024-10-20,OMB M-23-02 FY2024 agency report
+Department of the Treasury,Finance,No,No,No,2031,Not Started,2024-09-30,OMB M-23-02 FY2024 agency report
+General Services Administration,Government Services,Yes,Yes,No,2030,Planning,2024-12-05,GSA PQC migration roadmap (public)
+Department of State,Diplomatic,No,No,No,2031,Not Started,2024-08-15,OMB M-23-02 FY2024 agency report
+National Security Agency,Defense/Intelligence,Yes,Yes,Yes,2026,In Progress,2025-01-30,NSA CNSA 2.0 timeline (public)
+Department of Justice,Law Enforcement,No,No,No,2031,Not Started,2024-09-01,OMB M-23-02 FY2024 agency report
+Department of Veterans Affairs,Health/Benefits,Yes,No,No,2030,Planning,2024-10-10,OMB M-23-02 FY2024 agency report

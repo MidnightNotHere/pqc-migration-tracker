@@ -1,0 +1,11 @@
+vendor,product,category,version_first_supported,fips203_mlkem,fips204_mldsa,fips205_slhdsa,release_date,source
+OpenSSL,OpenSSL,TLS Library,3.5,Yes,Yes,Yes,2025-04-08,OpenSSL 3.5 release notes
+Google,BoringSSL,TLS Library,N/A (rolling),Yes,No,No,2024-08-01,BoringSSL changelog / Chrome release notes
+Google,Chrome,Browser,131,Yes,No,No,2024-11-12,Chrome release notes (X25519MLKEM768)
+Mozilla,Firefox,Browser,132,Yes,No,No,2024-10-29,Firefox release notes
+Cloudflare,Cloudflare TLS stack,CDN/TLS,N/A (rolling),Yes,No,No,2024-09-01,Cloudflare blog: PQC default rollout
+AWS,AWS-LC / s2n-tls,TLS Library,N/A (rolling),Yes,No,No,2024-06-01,AWS Security Blog PQC posts
+Microsoft,SymCrypt,Crypto Library,N/A (rolling),Yes,Yes,Yes,2024-09-01,Microsoft Security Blog PQC posts
+Apple,corecrypto,Crypto Library,N/A (rolling),Yes,No,No,2024-02-21,Apple Security: iMessage PQ3
+IBM,IBM Z16/Z17 crypto,Hardware/Crypto,N/A,Yes,Yes,No,2024-01-01,IBM Newsroom PQC announcements
+Amazon,Amazon S2N-QUIC,TLS Library,N/A (rolling),Yes,No,No,2024-06-01,AWS Security Blog PQC posts

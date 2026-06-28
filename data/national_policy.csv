@@ -1,0 +1,11 @@
+country_or_bloc,policy_name,year_announced,classical_deprecation_target,classical_prohibition_target,status,source
+United States,NSM-10 / CNSA 2.0,2022,2030,2033,In Progress,White House NSM-10; NSA CNSA 2.0 fact sheet
+European Union,ENISA PQC roadmap,2023,2030,2035,Planning,ENISA post-quantum cryptography roadmap
+United Kingdom,NCSC PQC migration guidance,2023,2031,2035,Planning,NCSC "Next steps in preparing for post-quantum cryptography"
+Germany,BSI PQC recommendations,2020,2030,N/A,Planning,BSI technical guideline TR-02102-1
+France,ANSSI PQC migration guidance,2022,2030,N/A,Planning,ANSSI views on post-quantum cryptography
+China,National cryptography standards (SM-series PQC),2023,N/A,N/A,Early Stage,OSCCA public statements (limited disclosure)
+Canada,CCCS PQC guidance,2023,2031,N/A,Planning,Canadian Centre for Cyber Security advisory
+Australia,ASD PQC guidance,2023,2030,N/A,Planning,Australian Signals Directorate advisory
+Japan,CRYPTREC PQC monitoring,2022,N/A,N/A,Early Stage,CRYPTREC public reports
+Singapore,CSA PQC guidelines,2023,2030,N/A,Planning,Cyber Security Agency of Singapore advisory
